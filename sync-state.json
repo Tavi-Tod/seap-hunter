@@ -1,0 +1,21 @@
+{
+  "lastSyncAt": "2026-12-10T10:48:09.684Z",
+  "lastFullSyncAt": "2026-12-10T10:48:09.684Z",
+  "lastResult": {
+    "success": true,
+    "liveReachable": true,
+    "error": null,
+    "days": 30,
+    "fetchedCount": 4588,
+    "itCount": 357,
+    "itActiveCount": 40,
+    "relevantCount": 40,
+    "addedCount": 80,
+    "updatedCount": 4508,
+    "removedCount": 0,
+    "totalCount": 9530,
+    "detailsCount": 40,
+    "durationMs": 186967,
+    "timestamp": "2026-12-10T10:48:09.684Z"
+  }
+}
